@@ -30,6 +30,79 @@ export default [
       ...tseslint.configs.recommended.rules,
       ...angular.configs.recommended.rules,
       "prettier/prettier": "error",
+      "@angular-eslint/directive-selector": [
+        "error",
+        {
+          type: "attribute",
+          prefix: "app",
+          style: "camelCase",
+        },
+      ],
+      "@angular-eslint/component-selector": [
+        "error",
+        {
+          type: "element",
+          prefix: "app",
+          style: "kebab-case",
+        },
+      ],
+      "@typescript-eslint/naming-convention": [
+        "error",
+        {
+          selector: "interface",
+          format: ["PascalCase"],
+          custom: {
+            regex: "^I[A-Z]",
+            match: true,
+          },
+        },
+        {
+          selector: "class",
+          format: ["PascalCase"],
+        },
+        {
+          selector: "function",
+          format: ["camelCase"],
+        },
+        {
+          selector: "method",
+          format: ["camelCase"],
+        },
+        {
+          selector: "variable",
+          format: ["camelCase"],
+          leadingUnderscore: "allow",
+        },
+        {
+          selector: "property",
+          format: ["camelCase"],
+          leadingUnderscore: "allow",
+        },
+        {
+          selector: "variable",
+          modifiers: ["const"],
+          format: ["UPPER_CASE"],
+        },
+        {
+          selector: "objectLiteralProperty",
+          format: ["camelCase"],
+          leadingUnderscore: "allow",
+        },
+      ],
+      "@typescript-eslint/explicit-function-return-type": "error",
+      "@typescript-eslint/no-empty-function": "error",
+      "@typescript-eslint/no-explicit-any": "error",
+      "@typescript-eslint/no-unused-vars": "error",
+      "@typescript-eslint/no-inferrable-types": "off",
+      "@typescript-eslint/typedef": [
+        "error",
+        {
+          memberVariableDeclaration: true,
+          propertyDeclaration: true,
+          parameter: true,
+          arrowParameter: true,
+        },
+      ],
     },
   },
 

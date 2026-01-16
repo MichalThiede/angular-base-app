@@ -2,6 +2,14 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.2.
 
+## Husky & Commit Convention initialization
+
+After clone this repo run:
+
+```bash
+npm run prepare
+```
+
 ## Development server
 
 To start a local development server, run:

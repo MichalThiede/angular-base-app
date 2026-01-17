@@ -1,14 +1,23 @@
-# AngularBaseApp
+# Major changes to configure new app
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.2.
+- delete package-lock.json file
+- open angular.json file and change "angular-base-app" in every place to your app name
+- open package.json file and change "angular-base-app" in every place to your app name
+- to install dependencies run:
 
-## Husky & Commit Convention initialization
+```bash
+npm i
+```
 
-After clone this repo run:
+- to initialize husky & commit convention run:
 
 ```bash
 npm run prepare
 ```
+
+# Angular App
+
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.2.
 
 ## Development server
 
